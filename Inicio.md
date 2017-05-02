@@ -15,7 +15,7 @@ https://vimeo.com/215638988
 
 https://vimeo.com/215640927
 
-**Smart swipe:** Navegar de viñeta en viñeta en lugar de página por página deslizando el dedo.
+**Smart swipe:** Navegar de viñeta en viñeta en lugar de página por página, deslizando el dedo.
 
 https://vimeo.com/215641773
 
