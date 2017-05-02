@@ -1,6 +1,6 @@
 Bienvenidos a la wiki de ComicZ.
 
-Este proyecto pretende ofrecer una mejor lectura de cómics digitales para dispositivos Android. Incluye funciones estándar como "swipe pages" (deslizar páginas) and "pinch to zoom" (zoom con dos dedos) y funciones avanzadas como "smart zoom" 
+Este proyecto pretende ofrecer una mejor lectura de cómics digitales para dispositivos Android. Incluye funciones estándar como "swipe pages" (deslizar páginas) y "pinch to zoom" (zoom con dos dedos) y funciones avanzadas como "smart zoom" 
  (zoom inteligente), "smart swipe" (transición de viñetas) y "frame layout" (resaltado de viñetas). Aquí una breve descripción de estas funciones.
 
 **Video resumen:** Ejemplo de vídeo con todas las funciones.
