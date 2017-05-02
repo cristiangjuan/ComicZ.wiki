@@ -19,7 +19,7 @@ https://vimeo.com/215640927
 
 https://vimeo.com/215641773
 
-**Frame layout:** Ver resaltado los límites de cada viñeta al dejar pulsada la pantalla brevemente.
+**Frame layout:** Ver resaltados los límites de cada viñeta al dejar pulsada la pantalla brevemente.
 
 https://vimeo.com/215642548
 
