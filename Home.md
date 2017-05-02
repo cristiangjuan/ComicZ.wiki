@@ -8,8 +8,10 @@ https://vimeo.com/215634490
 
 **Swipe pages and pinch to zoom:** Standard features used in common apps. Navigate horizontally through the comic pages and zoom in with a pinch gesture.
 
+https://vimeo.com/215638988
 
 **Smart zoom:** Zoom in to a specific frame by double tapping inside it.
+
 
 
 **Smart swipe:** Navigate horizontally through the frames of the comic with a fling gesture.
