@@ -12,13 +12,14 @@ https://vimeo.com/215638988
 
 **Smart zoom:** Zoom in to a specific frame by double tapping inside it.
 
-
+https://vimeo.com/215640927
 
 **Smart swipe:** Navigate horizontally through the frames of the comic with a fling gesture.
 
+https://vimeo.com/215641773
 
 **Frame layout:** See the frame layout of the page with a long press.
 
-
+https://vimeo.com/215642548
 
 This is a personal project created by Cristian Gómez Juan. You can contact me on cristiangjuan@gmail.com
