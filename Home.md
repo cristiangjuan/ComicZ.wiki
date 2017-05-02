@@ -5,7 +5,7 @@ This project aims to provide a better reading of comics in digital format for an
 Video summary: Short example video with all the features.
 
 
-Swipe pages and pinch zoom: Standard features used in common apps. Navigate horizontally through the comic pages and zoom in with a pinch gesture.
+Swipe pages and pinch to zoom: Standard features used in common apps. Navigate horizontally through the comic pages and zoom in with a pinch gesture.
 
 
 Smart zoom: Zoom in to a specific frame by double tapping inside it.
