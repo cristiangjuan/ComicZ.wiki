@@ -5,7 +5,8 @@ Este proyecto pretende ofrecer una mejor lectura de cómics digitales para dispo
 
 **Video resumen:** Vídeos de ejemplo con todas las funciones.
 
-https://vimeo.com/227881512 \n
+https://vimeo.com/227881512 
+
 https://vimeo.com/215634490
 
 **Swipe pages y pinch to zoom:** Funciones estándar usadas en aplicaciones relacionadas con la lectura de cómics o visualización de imágenes. Permite navegar horizontalmente a través de las páginas del cómic y hacer zoom haciendo un gesto de pinza con dos dedos.
