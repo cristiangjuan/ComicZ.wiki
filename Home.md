@@ -2,7 +2,9 @@ Welcome to the ComicZ wiki!
 
 This project aims to provide a better reading of comics in digital format for android devices. Includes standard features like "swipe pages" and "pinch to zoom" and advanced features like "smart zoom", "smart swipe" and "frame layout". Here is a description of this features.
 
-**Video summary:** Example video with all the features.
+**Video summary:** Example videos with all the features.
+
+https://vimeo.com/227881512
 
 https://vimeo.com/215634490
 
